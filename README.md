@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Excel Analytics Platform
 
@@ -116,3 +117,7 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 
 ## License
 This project is licensed under the MIT License.
+=======
+# -Excel-Analysis-project
+MERN-based Excel analytics platform featuring interactive data visualization, dynamic charts, authentication, and cloud database integration.
+>>>>>>> origin/main
