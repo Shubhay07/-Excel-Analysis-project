@@ -16,7 +16,7 @@ jobs:
         echo "Pinging server to keep it alive..."
         
         # Replace with your actual server URL
-        SERVER_URL="${{ secrets.SERVER_URL || 'https://your-render-app.onrender.com' }}"
+        SERVER_URL="${{ secrets.SERVER_URL || 'https://excel-analytics-api.onrender.com' }}"
         
         # Ping the health endpoint
         response=$(curl -s -o /dev/null -w "%{http_code}" "$SERVER_URL/health" --max-time 30)
@@ -32,7 +32,7 @@ jobs:
       run: |
         echo "Pinging alternative endpoint..."
         
-        SERVER_URL="${{ secrets.SERVER_URL || 'https://your-render-app.onrender.com' }}"
+        SERVER_URL="${{ secrets.SERVER_URL || 'https://excel-analytics-api.onrender.com' }}"
         
         # Ping the basic ping endpoint
         response=$(curl -s -o /dev/null -w "%{http_code}" "$SERVER_URL/ping" --max-time 30)
@@ -47,7 +47,7 @@ jobs:
       run: |
         echo "Checking keep-alive service status..."
         
-        SERVER_URL="${{ secrets.SERVER_URL || 'https://your-render-app.onrender.com' }}"
+        SERVER_URL="${{ secrets.SERVER_URL || 'https://excel-analytics-api.onrender.com' }}"
         
         # Check keep-alive status
         status=$(curl -s "$SERVER_URL/health/keep-alive/status" --max-time 30)
